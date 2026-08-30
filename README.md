@@ -36,6 +36,8 @@ Daily sales performance
 
 
 <img width="960" height="376" alt="Product - Ecom" src="https://github.com/user-attachments/assets/de59cf85-3c1a-4a13-9fde-a5efaa54eda9" />
+
+
 2. E-Commerce Products
 
 Top-performing product/category analysis
@@ -56,6 +58,8 @@ Highest-revenue customer state identification
 
 
 <img width="960" height="376" alt="Orders -Ecom" src="https://github.com/user-attachments/assets/952479a8-f90f-48aa-81fe-a7d0693ecfc3" />
+
+
 4. E-Commerce Orders
 
 Delivered, cancelled, and processing orders
