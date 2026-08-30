@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/6081489b-1d23-430e-a8c1-52f18afd3620
-
 
 
 # Power-BI-E-commerce-Analysis
@@ -21,6 +19,9 @@ Power BI Visualizations — Interactive charts, cards, tables & slicers
 🎯 Project Objective
 
 The objective of this project is to demonstrate how Power BI can be used to convert E-Commerce transactional data into meaningful business insights and support decision-making across sales, products, customers, payments, and order operations.
+
+https://github.com/user-attachments/assets/6081489b-1d23-430e-a8c1-52f18afd3620
+
 
 📌 Dashboard Pages
 
