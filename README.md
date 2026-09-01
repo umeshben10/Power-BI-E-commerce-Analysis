@@ -25,9 +25,6 @@ https://github.com/user-attachments/assets/6081489b-1d23-430e-a8c1-52f18afd3620
 
 📌 Dashboard Pages
 
-
-<img width="1920" height="749" alt="Sales-Ecom" src="https://github.com/user-attachments/assets/ab897d63-f43a-44ee-87fd-6fcbd3b93397" />
-
 1. E-Commerce Sales
 
 Total Sales: 30.45M
@@ -38,10 +35,7 @@ Shipping Charges: 3.96M
 Delivery Order Rate: 97.89%
 Year-wise and month-wise sales trends
 Daily sales performance
-
-
-<img width="960" height="376" alt="Product - Ecom" src="https://github.com/user-attachments/assets/de59cf85-3c1a-4a13-9fde-a5efaa54eda9" />
-
+<img width="1920" height="749" alt="Sales-Ecom" src="https://github.com/user-attachments/assets/ab897d63-f43a-44ee-87fd-6fcbd3b93397" />
 
 2. E-Commerce Products
 
@@ -51,7 +45,10 @@ Shipping charges by product category
 Highest-selling product identification
 Product category revenue comparison
 
-<img width="960" height="377" alt="Customer - Ecom" src="https://github.com/user-attachments/assets/95c4dab2-f11f-4051-b058-6c032c433831" />
+
+<img width="960" height="376" alt="Product - Ecom" src="https://github.com/user-attachments/assets/de59cf85-3c1a-4a13-9fde-a5efaa54eda9" />
+
+
 
 3. E-Commerce Customer Analysis
 
@@ -61,8 +58,8 @@ Sales by customer state
 Orders by city
 Highest-revenue customer state identification
 
+<img width="960" height="377" alt="Customer - Ecom" src="https://github.com/user-attachments/assets/95c4dab2-f11f-4051-b058-6c032c433831" />
 
-<img width="960" height="376" alt="Orders -Ecom" src="https://github.com/user-attachments/assets/952479a8-f90f-48aa-81fe-a7d0693ecfc3" />
 
 
 4. E-Commerce Orders
@@ -74,6 +71,13 @@ Before-delivery-date and on-time delivery analysis
 Payment method distribution
 Payment revenue by payment type
 Late delivery and customer-institution metrics
+
+<img width="960" height="376" alt="Orders -Ecom" src="https://github.com/user-attachments/assets/952479a8-f90f-48aa-81fe-a7d0693ecfc3" />
+
+
+Model --
+
+<img width="1272" height="819" alt="Ele - Model" src="https://github.com/user-attachments/assets/5a91ea40-6d09-447e-a910-675ccf03fbb9" />
 
 
 
