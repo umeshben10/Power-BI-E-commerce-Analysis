@@ -35,6 +35,7 @@ Shipping Charges: 3.96M
 Delivery Order Rate: 97.89%
 Year-wise and month-wise sales trends
 Daily sales performance
+
 <img width="1920" height="749" alt="Sales-Ecom" src="https://github.com/user-attachments/assets/ab897d63-f43a-44ee-87fd-6fcbd3b93397" />
 
 2. E-Commerce Products
